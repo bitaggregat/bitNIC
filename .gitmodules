@@ -1,0 +1,3 @@
+[submodule "software/rv003usb"]
+	path = software/rv003usb
+	url = https://github.com/cnlohr/rv003usb
